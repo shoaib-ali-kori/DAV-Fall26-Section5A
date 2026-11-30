@@ -1,0 +1,10 @@
+feeder_name,region,option,cost,low_cash,high_cash,low_hours,high_hours,low,high
+Brick Kiln Feeder,Rural,Upgrade,15,0.0,0.0,342.18,532.28,0.45,0.7
+Dry Port Feeder,Industrial,Community,3,2383703.0,5959257.5,0.0,0.0,0.1,0.25
+Fountain Feeder,Central,Community,3,2368169.1,5920422.75,0.0,0.0,0.1,0.25
+Library Feeder,Central,Upgrade,15,0.0,0.0,648.375,1008.5833333333333,0.45,0.7
+Library Feeder,Central,Smart,8,11244942.799999999,19277044.8,0.0,0.0,0.35,0.6
+Meadow Feeder,Suburban,Cabling,12,15812465.9156648,26354109.859441333,0.0,0.0,0.3,0.5
+Meadow Feeder,Suburban,Smart,8,11260029.549999999,19302907.8,0.0,0.0,0.35,0.6
+Museum Feeder,Central,Community,3,2693981.2,6734953.0,0.0,0.0,0.1,0.25
+Pinewood Feeder,Suburban,Community,3,2650106.2,6625265.5,0.0,0.0,0.1,0.25

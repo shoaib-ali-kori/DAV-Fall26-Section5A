@@ -1,0 +1,1081 @@
+feeder_name,month,tariff_category,amount_billed_rs,amount_paid_rs
+Pasture Feeder,2025-09,domestic,2934027.0,2753104.0
+Tubewell Feeder,2025-02,agricultural,2096712.0,1706880.0
+Warehouse Feeder,2025-12,domestic,798434.0,709839.0
+Sunrise Feeder,2025-04,commercial,2616886.0,2428230.0
+Orchard Feeder,2025-11,domestic,6692190.0,6344190.0
+Clocktower Feeder,2025-12,commercial,2206903.0,1741603.0
+Foundry Feeder,2025-09,industrial,12809546.0,12021577.0
+Sunrise Feeder,2025-02,domestic,,
+Museum Feeder,2025-10,commercial,5682832.0,4346094.0
+Meadow Feeder,2025-10,domestic,7574200.0,5698311.0
+Tubewell Feeder,2025-08,agricultural,3346283.0,2752774.0
+Assembly Feeder,2025-04,industrial,10754489.0,10255824.0
+Riverside Feeder,2025-10,commercial,1314061.0,1273743.0
+Hillview Feeder,2025-06,commercial,3838728.0,3482602.0
+Pasture Feeder,2025-12,agricultural,1481602.0,1300393.0
+City Park Feeder,2025-03,commercial,7370397.0,6472035.0
+Textile Feeder,2025-10,commercial,1890838.0,1679249.0
+Stonebridge Feeder,2025-04,domestic,4232663.0,3479434.0
+Pasture Feeder,2025-03,agricultural,1622749.0,1520874.0
+Library Feeder,2025-02,domestic,5017188.0,3989171.0
+Garden Feeder,2025-05,domestic,5414929.0,5078597.0
+Sunrise Feeder,2025-04,domestic,6620965.0,6227432.0
+Canal Feeder,2025-09,domestic,3757098.0,2996008.0
+Warehouse Feeder,2025-09,commercial,2525482.0,2200693.0
+Stadium Feeder,2025-03,commercial,7382837.0,6480766.0
+Garden Feeder,2025-11,domestic,4215101.0,3926713.0
+City Park Feeder,2025-10,domestic,6601702.0,5572350.0
+Orchard Feeder,2025-08,commercial,3664854.0,3541962.0
+Cement Feeder,2025-05,commercial,2383060.0,2200722.0
+Orchard Feeder,2025-09,domestic,8563062.0,8093666.0
+Fountain Feeder,2025-04,commercial,8071104.0,7022845.0
+Maple Feeder,2025-10,domestic,2012431.0,1565346.0
+Canal Feeder,2025-01,domestic,2769963.0,2310061.0
+Clocktower Feeder,2025-04,commercial,2399441.0,1819414.0
+Museum Feeder,2025-11,commercial,5488266.0,4428988.0
+Riverside Feeder,2025-04,commercial,1551382.0,1460030.0
+Windmill Feeder,2025-12,domestic,3017935.0,2532181.0
+Hillview Feeder,2025-10,domestic,6441914.0,5681085.0
+Station Feeder,2025-02,domestic,4547481.0,4305637.0
+Fountain Feeder,2025-07,domestic,7516797.0,6319922.0
+Textile Feeder,2025-02,commercial,,
+Garden Feeder,2025-03,domestic,4831119.0,4437927.0
+Cold Store Feeder,2025-12,industrial,8632852.0,8391184.0
+Hillview Feeder,2025-08,domestic,8793640.0,7480398.0
+Chemical Feeder,2025-05,domestic,971696.0,936903.0
+Dry Port Feeder,2025-08,commercial,4007013.0,3552128.0
+Dry Port Feeder,2025-11,domestic,1262759.0,1085667.0
+Packaging Feeder,2025-11,domestic,913103.0,764236.0
+Tubewell Feeder,2025-05,domestic,5274469.0,4219108.0
+Museum Feeder,2025-12,domestic,4167173.0,3391584.0
+Meadow Feeder,2025-05,commercial,4008530.0,2937420.0
+Meadow Feeder,2025-06,commercial,4192043.0,3186219.0
+Sunrise Feeder,2025-02,commercial,2111424.0,2023140.0
+Tubewell Feeder,2025-11,domestic,4016712.0,3419787.0
+Pasture Feeder,2025-10,agricultural,1588376.0,1468268.0
+Court Road Feeder,2025-06,domestic,4628220.0,4075011.0
+Pinewood Feeder,2025-10,domestic,4583136.0,3375010.0
+Maple Feeder,2025-10,commercial,803240.0,630876.0
+Court Road Feeder,2025-02,domestic,3155064.0,2781682.0
+Warehouse Feeder,2025-11,industrial,7769311.0,7059651.0
+Valley Feeder,2025-02,commercial,1366798.0,1178841.0
+Warehouse Feeder,2025-10,domestic,962679.0,842888.0
+Chemical Feeder,2025-03,industrial,7372668.0,7178959.0
+Cold Store Feeder,2025-07,commercial,3077069.0,2868449.0
+Pasture Feeder,2025-01,agricultural,1409570.0,1351698.0
+Mango Grove Feeder,2025-01,domestic,2760290.0,2068688.0
+Court Road Feeder,2025-09,commercial,5282241.0,4696823.0
+Riverside Feeder,2025-04,domestic,3625762.0,3382662.0
+City Park Feeder,2025-05,commercial,10172894.0,8782279.0
+Steel Yard Feeder,2025-05,domestic,906600.0,886853.0
+Foundry Feeder,2025-06,domestic,1577953.0,1544901.0
+Warehouse Feeder,2025-02,commercial,1697062.0,1473360.0
+Dry Port Feeder,2025-11,commercial,2788141.0,2508953.0
+Court Road Feeder,2025-11,domestic,2901855.0,2646636.0
+Foundry Feeder,2025-01,commercial,2551380.0,2405782.0
+Packaging Feeder,2025-12,domestic,957824.0,829652.0
+Windmill Feeder,2025-06,domestic,4634292.0,3822030.0
+Valley Feeder,2025-03,domestic,3462416.0,3064957.0
+Dry Port Feeder,2025-01,domestic,1163938.0,979409.0
+Textile Feeder,2025-11,commercial,1786493.0,1521108.0
+Clocktower Feeder,2025-06,domestic,2492585.0,1909945.0
+Meadow Feeder,2025-10,commercial,3135783.0,2451971.0
+Warehouse Feeder,2025-04,commercial,2114839.0,1891741.0
+Hillview Feeder,2025-12,commercial,2515580.0,2189102.0
+Fountain Feeder,2025-05,commercial,8535841.0,7225334.0
+Mango Grove Feeder,2025-12,agricultural,1579540.0,1274826.0
+Meadow Feeder,2025-09,domestic,8959057.0,7016154.0
+Canal Feeder,2025-11,agricultural,1642695.0,1397056.0
+Steel Yard Feeder,2025-02,commercial,1563792.0,1456239.0
+Stadium Feeder,2025-01,domestic,5618846.0,4881486.0
+Meadow Feeder,2025-02,commercial,2360304.0,1780361.0
+Stonebridge Feeder,2025-09,domestic,4817489.0,3752266.0
+Valley Feeder,2025-07,commercial,2098488.0,1833895.0
+Tubewell Feeder,2025-04,domestic,4873058.0,4301001.0
+Dry Port Feeder,2025-03,domestic,1353837.0,1206202.0
+Assembly Feeder,2025-01,commercial,2293221.0,2186280.0
+Warehouse Feeder,2025-04,domestic,891044.0,796234.0
+Sunrise Feeder,2025-12,commercial,2654077.0,2621061.0
+Assembly Feeder,2025-09,domestic,1192886.0,1137496.0
+Chemical Feeder,2025-02,domestic,656994.0,638712.0
+Packaging Feeder,2025-05,commercial,2738129.0,2395106.0
+Packaging Feeder,2025-06,commercial,,
+Cement Feeder,2025-06,industrial,11518946.0,11292394.0
+Library Feeder,2025-10,commercial,7529925.0,5923034.0
+Fountain Feeder,2025-04,domestic,5898777.0,5364850.0
+Assembly Feeder,2025-04,domestic,1212726.0,1128634.0
+Canal Feeder,2025-10,agricultural,1753508.0,1424663.0
+Dry Port Feeder,2025-07,domestic,1791029.0,1586540.0
+Steel Yard Feeder,2025-09,domestic,859768.0,844720.0
+Court Road Feeder,2025-05,domestic,4330738.0,3811495.0
+Packaging Feeder,2025-02,commercial,2083474.0,1749483.0
+Barrage Feeder,2025-06,domestic,4705438.0,3895073.0
+Steel Yard Feeder,2025-08,domestic,956886.0,927822.0
+Textile Feeder,2025-04,commercial,1781817.0,1566373.0
+Stonebridge Feeder,2025-12,agricultural,2029373.0,1558378.0
+Textile Feeder,2025-04,industrial,7613728.0,6942019.0
+Chemical Feeder,2025-05,commercial,2194881.0,2053125.0
+Sunrise Feeder,2025-10,domestic,6781033.0,6173590.0
+Greenfield Feeder,2025-11,domestic,3901185.0,3213730.0
+Cement Feeder,2025-06,commercial,2836594.0,2704155.0
+Steel Yard Feeder,2025-03,domestic,677330.0,670195.0
+Library Feeder,2025-03,commercial,7049982.0,5590607.0
+Valley Feeder,2025-02,domestic,3363871.0,2840542.0
+Assembly Feeder,2025-07,domestic,1410898.0,1321150.0
+Station Feeder,2025-08,commercial,9013044.0,8646860.0
+Meadow Feeder,2025-03,commercial,2829614.0,2171960.0
+Harvest Feeder,2025-02,domestic,,
+Stonebridge Feeder,2025-02,domestic,3476044.0,2700072.0
+Brick Kiln Feeder,2025-05,domestic,,
+Assembly Feeder,2025-08,domestic,1419623.0,1252754.0
+Orchard Feeder,2025-05,domestic,9451042.0,9396238.0
+Lakeside Feeder,2025-06,domestic,6124969.0,5134609.0
+Textile Feeder,2025-09,commercial,2097508.0,1767194.0
+Valley Feeder,2025-04,domestic,4115284.0,3779893.0
+Clocktower Feeder,2025-08,domestic,2207823.0,1737340.0
+Lakeside Feeder,2025-04,domestic,6004779.0,5094338.0
+Stonebridge Feeder,2025-03,agricultural,2121720.0,1780216.0
+Brick Kiln Feeder,2025-08,agricultural,910290.0,723929.0
+Museum Feeder,2025-02,domestic,4039944.0,3294767.0
+Tubewell Feeder,2025-05,agricultural,2976958.0,2527532.0
+Court Road Feeder,2025-08,domestic,4561885.0,4036256.0
+Harvest Feeder,2025-04,agricultural,2531637.0,2236860.0
+Hillview Feeder,2025-05,commercial,3380717.0,2863301.0
+Greenfield Feeder,2025-03,domestic,4180460.0,3240770.0
+Valley Feeder,2025-09,domestic,4262108.0,3937037.0
+Orchard Feeder,2025-12,domestic,7086528.0,6396121.0
+Foundry Feeder,2025-05,domestic,1406995.0,1402979.0
+Stonebridge Feeder,2025-09,agricultural,2624881.0,2124325.0
+Assembly Feeder,2025-02,commercial,2315417.0,2167858.0
+Harvest Feeder,2025-04,domestic,4429765.0,3952301.0
+Station Feeder,2025-05,commercial,8060988.0,7330975.0
+Foundry Feeder,2025-08,industrial,14770195.0,14545449.0
+Cold Store Feeder,2025-01,commercial,2160722.0,1966680.0
+Steel Yard Feeder,2025-10,domestic,748652.0,724321.0
+Old Bazaar Feeder,2025-10,commercial,1681650.0,1239600.0
+Pinewood Feeder,2025-01,domestic,4438927.0,3269694.0
+Canal Feeder,2025-09,agricultural,2191589.0,1837706.0
+Sunrise Feeder,2025-03,domestic,6179414.0,5657324.0
+Steel Yard Feeder,2025-01,domestic,639427.0,615658.0
+City Park Feeder,2025-12,commercial,8157525.0,7283418.0
+Station Feeder,2025-06,commercial,8623827.0,8623827.0
+Stadium Feeder,2025-10,commercial,7434365.0,6659528.0
+Stonebridge Feeder,2025-08,agricultural,3000518.0,2465341.0
+Foundry Feeder,2025-02,industrial,10196404.0,10196404.0
+Packaging Feeder,2025-10,commercial,2406811.0,1984440.0
+Warehouse Feeder,2025-05,commercial,2635362.0,2391382.0
+Stadium Feeder,2025-03,domestic,5631190.0,4886602.0
+Foundry Feeder,2025-02,domestic,1041324.0,983296.0
+Maple Feeder,2025-07,domestic,2955195.0,2336443.0
+Dry Port Feeder,2025-08,domestic,1668901.0,1472678.0
+Hillview Feeder,2025-03,domestic,6130835.0,5526425.0
+Warehouse Feeder,2025-12,commercial,1956913.0,1725845.0
+Canal Feeder,2025-12,agricultural,1744151.0,1503087.0
+Chemical Feeder,2025-06,domestic,1178827.0,1178827.0
+Well Side Feeder,2025-05,domestic,4887100.0,3487117.0
+Well Side Feeder,2025-11,domestic,3802141.0,2863105.0
+Sunrise Feeder,2025-11,domestic,5729975.0,5603902.0
+Cold Store Feeder,2025-10,industrial,8911074.0,7967231.0
+Windmill Feeder,2025-09,domestic,3931493.0,3309578.0
+Tubewell Feeder,2025-08,domestic,5838538.0,4953166.0
+Tubewell Feeder,2025-09,domestic,5007952.0,4342073.0
+Packaging Feeder,2025-12,commercial,2286571.0,1972779.0
+Dry Port Feeder,2025-01,commercial,2714200.0,2432084.0
+Pinewood Feeder,2025-11,domestic,4236923.0,2850755.0
+Pasture Feeder,2025-11,agricultural,1302333.0,1232026.0
+Clocktower Feeder,2025-07,domestic,2547220.0,2020891.0
+Chemical Feeder,2025-06,commercial,2738399.0,2548684.0
+Fountain Feeder,2025-03,commercial,7128729.0,6167689.0
+Cement Feeder,2025-08,industrial,4121970.0,4121970.0
+Old Bazaar Feeder,2025-10,domestic,1386043.0,1042644.0
+Mango Grove Feeder,2025-02,agricultural,1609480.0,1279322.0
+Warehouse Feeder,2025-03,domestic,896198.0,767336.0
+Riverside Feeder,2025-08,domestic,4540086.0,4156064.0
+Dry Port Feeder,2025-05,commercial,2025499.0,1862603.0
+Chemical Feeder,2025-07,commercial,2437712.0,2437489.0
+Harvest Feeder,2025-12,agricultural,2365941.0,2053485.0
+Greenfield Feeder,2025-12,domestic,3772938.0,3072128.0
+Station Feeder,2025-01,commercial,6522540.0,6234592.0
+Pasture Feeder,2025-01,domestic,2403066.0,2182505.0
+Cement Feeder,2025-11,industrial,7206025.0,6549782.0
+Stadium Feeder,2025-12,domestic,5730032.0,4790019.0
+Station Feeder,2025-05,domestic,6518359.0,6112208.0
+Sunrise Feeder,2025-08,commercial,3144294.0,3088281.0
+Dry Port Feeder,2025-09,commercial,3491434.0,3068505.0
+Well Side Feeder,2025-01,agricultural,2093561.0,1511063.0
+City Park Feeder,2025-08,commercial,10983789.0,9935803.0
+Museum Feeder,2025-02,commercial,5382675.0,4415220.0
+Packaging Feeder,2025-05,industrial,11011334.0,9422562.0
+Cold Store Feeder,2025-10,domestic,919530.0,845089.0
+Old Bazaar Feeder,2025-08,commercial,2174655.0,1583860.0
+Chemical Feeder,2025-12,commercial,1810988.0,1661241.0
+Barrage Feeder,2025-09,domestic,3685316.0,3003813.0
+Warehouse Feeder,2025-05,domestic,1048894.0,936662.0
+Chemical Feeder,2025-02,industrial,6928854.0,6922134.0
+Mango Grove Feeder,2025-01,agricultural,1634107.0,1258506.0
+Canal Feeder,2025-02,agricultural,1488227.0,1244559.0
+Textile Feeder,2025-09,domestic,835665.0,760207.0
+Valley Feeder,2025-10,domestic,3824112.0,3412419.0
+Garden Feeder,2025-07,domestic,6234457.0,5731051.0
+Packaging Feeder,2025-12,industrial,8786352.0,7536074.0
+Cement Feeder,2025-09,commercial,2308290.0,2276750.0
+Dry Port Feeder,2025-05,industrial,8759953.0,8143434.0
+Garden Feeder,2025-02,domestic,3874676.0,3753830.0
+Warehouse Feeder,2025-01,domestic,746607.0,675344.0
+Foundry Feeder,2025-01,industrial,10495339.0,10443668.0
+Greenfield Feeder,2025-04,commercial,1650432.0,1347994.0
+Sunrise Feeder,2025-09,domestic,7359373.0,6981062.0
+Valley Feeder,2025-03,commercial,1473888.0,1288871.0
+Canal Feeder,2025-03,agricultural,,
+Packaging Feeder,2025-04,commercial,2381909.0,2037671.0
+Cold Store Feeder,2025-09,domestic,1194482.0,1116696.0
+Harvest Feeder,2025-06,domestic,5760124.0,4921923.0
+Pasture Feeder,2025-08,agricultural,2009380.0,1847207.0
+Riverside Feeder,2025-08,commercial,1858074.0,1736566.0
+Tubewell Feeder,2025-01,agricultural,2521587.0,2079327.0
+Clocktower Feeder,2025-06,commercial,3067895.0,2275994.0
+Sunrise Feeder,2025-07,commercial,3564447.0,3360165.0
+Meadow Feeder,2025-04,commercial,2997485.0,2205939.0
+Harvest Feeder,2025-12,domestic,4197258.0,3515029.0
+Stonebridge Feeder,2025-05,agricultural,2560447.0,2049856.0
+Hillview Feeder,2025-01,domestic,6359038.0,5510589.0
+Windmill Feeder,2025-05,domestic,3827097.0,3124574.0
+Dry Port Feeder,2025-02,commercial,2780438.0,2457870.0
+Tubewell Feeder,2025-10,agricultural,2507336.0,2028862.0
+Riverside Feeder,2025-10,domestic,3314911.0,3127633.0
+Barrage Feeder,2025-04,domestic,,
+Warehouse Feeder,2025-06,industrial,11390442.0,10206507.0
+Warehouse Feeder,2025-07,industrial,11350763.0,10125550.0
+Meadow Feeder,2025-06,domestic,10648646.0,8268175.0
+Assembly Feeder,2025-03,industrial,9740039.0,9423331.0
+Barrage Feeder,2025-09,agricultural,2191510.0,1792484.0
+Old Bazaar Feeder,2025-12,commercial,1646013.0,1241300.0
+Orchard Feeder,2025-11,commercial,2808862.0,2639131.0
+Maple Feeder,2025-06,commercial,1062754.0,842728.0
+Pasture Feeder,2025-12,domestic,2636248.0,2437634.0
+Greenfield Feeder,2025-01,commercial,1435154.0,1171422.0
+Greenfield Feeder,2025-09,commercial,1932015.0,1550251.0
+Museum Feeder,2025-07,domestic,6403774.0,5073638.0
+Garden Feeder,2025-08,domestic,6297907.0,5538712.0
+Cold Store Feeder,2025-06,industrial,12988205.0,12159148.0
+Maple Feeder,2025-05,domestic,2346806.0,1798359.0
+Old Bazaar Feeder,2025-12,domestic,1262165.0,940937.0
+Maple Feeder,2025-02,commercial,676832.0,533442.0
+Harvest Feeder,2025-07,domestic,5849692.0,4763806.0
+Orchard Feeder,2025-08,domestic,9986474.0,8964780.0
+Cold Store Feeder,2025-03,commercial,2140486.0,2018754.0
+Meadow Feeder,2025-08,commercial,4268468.0,3516252.0
+Dry Port Feeder,2025-07,commercial,4443304.0,4038871.0
+Packaging Feeder,2025-07,domestic,1258990.0,1106762.0
+Garden Feeder,2025-04,commercial,6264282.0,5846460.0
+Orchard Feeder,2025-03,commercial,2932888.0,2826300.0
+Foundry Feeder,2025-12,domestic,1237110.0,1219016.0
+Hillview Feeder,2025-09,domestic,7829850.0,7070613.0
+Warehouse Feeder,2025-01,industrial,7833872.0,7002460.0
+Brick Kiln Feeder,2025-11,agricultural,607443.0,483783.0
+Orchard Feeder,2025-12,commercial,3044603.0,2906523.0
+Barrage Feeder,2025-12,agricultural,1893800.0,1513906.0
+Harvest Feeder,2025-03,domestic,3981414.0,3483953.0
+Greenfield Feeder,2025-07,domestic,5898427.0,4467240.0
+Station Feeder,2025-11,domestic,4782237.0,4564384.0
+Cement Feeder,2025-03,industrial,7528000.0,7528000.0
+Barrage Feeder,2025-04,agricultural,2010630.0,1532828.0
+Well Side Feeder,2025-08,agricultural,3169165.0,2400524.0
+Brick Kiln Feeder,2025-07,domestic,1679241.0,1402016.0
+Court Road Feeder,2025-12,commercial,4036448.0,3569014.0
+Pinewood Feeder,2025-03,commercial,1736583.0,1120900.0
+Harvest Feeder,2025-10,domestic,4135386.0,3627961.0
+Clocktower Feeder,2025-01,commercial,1976743.0,1555480.0
+Textile Feeder,2025-05,domestic,894656.0,782468.0
+Stadium Feeder,2025-06,commercial,10273099.0,9017668.0
+Meadow Feeder,2025-05,domestic,9947317.0,7777346.0
+Cement Feeder,2025-11,commercial,1798829.0,1653162.0
+Maple Feeder,2025-01,domestic,1784032.0,1340787.0
+City Park Feeder,2025-04,domestic,7089240.0,6211868.0
+Maple Feeder,2025-11,domestic,1829910.0,1373324.0
+Stadium Feeder,2025-08,domestic,7776960.0,6645788.0
+Warehouse Feeder,2025-07,domestic,1185383.0,1033121.0
+Assembly Feeder,2025-11,industrial,8852048.0,8488005.0
+Cold Store Feeder,2025-08,domestic,1273186.0,1142718.0
+Orchard Feeder,2025-04,commercial,3185535.0,2957736.0
+Canal Feeder,2025-05,agricultural,2242855.0,1862029.0
+Fountain Feeder,2025-08,domestic,7371428.0,6299288.0
+Stonebridge Feeder,2025-03,domestic,3631960.0,2824604.0
+Court Road Feeder,2025-08,commercial,6437913.0,5755919.0
+Textile Feeder,2025-10,domestic,777797.0,745724.0
+Library Feeder,2025-06,domestic,7485156.0,6327839.0
+Cold Store Feeder,2025-02,industrial,8329371.0,7342898.0
+Tubewell Feeder,2025-03,agricultural,2360470.0,1967783.0
+Stonebridge Feeder,2025-06,domestic,5586132.0,4230121.0
+Warehouse Feeder,2025-12,industrial,8189586.0,7066875.0
+Pasture Feeder,2025-11,domestic,2359797.0,2161775.0
+Chemical Feeder,2025-10,industrial,8042305.0,7871921.0
+Textile Feeder,2025-01,commercial,1586792.0,1395207.0
+Cement Feeder,2025-03,domestic,784900.0,749224.0
+Library Feeder,2025-05,commercial,9245745.0,7510844.0
+Pinewood Feeder,2025-07,commercial,2702493.0,1894467.0
+Clocktower Feeder,2025-10,domestic,1911760.0,1486261.0
+Canal Feeder,2025-02,domestic,2602403.0,2187452.0
+Court Road Feeder,2025-09,domestic,4040402.0,3652660.0
+Lakeside Feeder,2025-12,domestic,6101613.0,5190070.0
+Cold Store Feeder,2025-11,commercial,2004453.0,1847727.0
+Tubewell Feeder,2025-07,domestic,,
+Fountain Feeder,2025-01,domestic,4930303.0,4168413.0
+Dry Port Feeder,2025-12,commercial,3077931.0,2668679.0
+Museum Feeder,2025-06,commercial,7536841.0,5920658.0
+Harvest Feeder,2025-05,domestic,4991370.0,4412458.0
+Well Side Feeder,2025-09,domestic,4924552.0,3652298.0
+Pinewood Feeder,2025-04,commercial,1999625.0,1413101.0
+Pasture Feeder,2025-07,agricultural,2126544.0,1994404.0
+Brick Kiln Feeder,2025-06,domestic,1565043.0,1268206.0
+Foundry Feeder,2025-03,industrial,10606589.0,9688474.0
+Station Feeder,2025-08,domestic,7118238.0,6834894.0
+Library Feeder,2025-07,commercial,10274501.0,8309169.0
+Greenfield Feeder,2025-07,commercial,2312059.0,1980910.0
+Pasture Feeder,2025-04,domestic,2793720.0,2622369.0
+Steel Yard Feeder,2025-04,industrial,7745886.0,7520909.0
+Old Bazaar Feeder,2025-05,commercial,2063610.0,1501809.0
+Garden Feeder,2025-10,domestic,4913797.0,4549803.0
+Packaging Feeder,2025-10,domestic,1017372.0,885241.0
+Meadow Feeder,2025-03,domestic,7271300.0,5823009.0
+Textile Feeder,2025-10,industrial,7411324.0,6580972.0
+Barrage Feeder,2025-06,agricultural,2703834.0,2138222.0
+Pasture Feeder,2025-08,domestic,3488542.0,3272386.0
+Foundry Feeder,2025-10,industrial,11052700.0,10719251.0
+Harvest Feeder,2025-05,agricultural,2860247.0,2365598.0
+Textile Feeder,2025-02,industrial,6666519.0,5985748.0
+Cement Feeder,2025-12,industrial,7743149.0,7321064.0
+Library Feeder,2025-11,commercial,6241934.0,5104349.0
+Textile Feeder,2025-12,domestic,722705.0,637774.0
+Tubewell Feeder,2025-09,agricultural,2875226.0,2307696.0
+Library Feeder,2025-12,domestic,5331271.0,4246335.0
+Warehouse Feeder,2025-10,commercial,2253993.0,2085618.0
+Riverside Feeder,2025-01,domestic,2924744.0,2756740.0
+Assembly Feeder,2025-08,commercial,3429346.0,3194721.0
+Cold Store Feeder,2025-03,industrial,8718356.0,8074648.0
+Old Bazaar Feeder,2025-04,domestic,1486208.0,1114531.0
+Steel Yard Feeder,2025-07,commercial,2314794.0,2299461.0
+Meadow Feeder,2025-11,domestic,6765361.0,5314387.0
+Chemical Feeder,2025-01,industrial,7060911.0,7060911.0
+Stonebridge Feeder,2025-05,domestic,,
+Pinewood Feeder,2025-11,commercial,1632678.0,1167760.0
+Orchard Feeder,2025-09,commercial,3386810.0,3107361.0
+Greenfield Feeder,2025-02,domestic,3804636.0,3102899.0
+Hillview Feeder,2025-02,commercial,2137403.0,1733875.0
+Textile Feeder,2025-04,domestic,789922.0,682078.0
+Mango Grove Feeder,2025-02,domestic,2697799.0,2012866.0
+Cold Store Feeder,2025-02,domestic,838908.0,779737.0
+Stonebridge Feeder,2025-10,agricultural,2282735.0,1818557.0
+Museum Feeder,2025-07,commercial,8294287.0,6671166.0
+Court Road Feeder,2025-01,commercial,4148168.0,3748804.0
+Stadium Feeder,2025-10,domestic,5797566.0,4939424.0
+Cement Feeder,2025-01,industrial,7369324.0,6802650.0
+Well Side Feeder,2025-07,agricultural,3103908.0,2247245.0
+City Park Feeder,2025-11,domestic,5609031.0,4839111.0
+Fountain Feeder,2025-10,domestic,5654835.0,4995542.0
+Old Bazaar Feeder,2025-09,domestic,1578765.0,1128569.0
+Greenfield Feeder,2025-06,domestic,5750383.0,4467858.0
+Greenfield Feeder,2025-06,commercial,2259995.0,1817542.0
+Cement Feeder,2025-10,domestic,793514.0,787685.0
+Orchard Feeder,2025-06,commercial,3892728.0,3511969.0
+Steel Yard Feeder,2025-12,commercial,1598929.0,1460169.0
+Steel Yard Feeder,2025-11,domestic,703184.0,681528.0
+Windmill Feeder,2025-10,agricultural,1933960.0,1690903.0
+Old Bazaar Feeder,2025-06,domestic,,
+Dry Port Feeder,2025-08,industrial,15681628.0,13481164.0
+Well Side Feeder,2025-04,domestic,4443672.0,3330543.0
+Cement Feeder,2025-05,industrial,9902294.0,9535906.0
+Assembly Feeder,2025-12,domestic,943922.0,869877.0
+Barrage Feeder,2025-08,domestic,4649584.0,3806144.0
+Textile Feeder,2025-08,industrial,9263032.0,7877232.0
+Barrage Feeder,2025-03,domestic,3167720.0,2589124.0
+Textile Feeder,2025-05,industrial,8768300.0,7682042.0
+Station Feeder,2025-06,domestic,7228958.0,7191338.0
+Well Side Feeder,2025-07,domestic,5300039.0,3967515.0
+Garden Feeder,2025-01,domestic,4359909.0,4200830.0
+Library Feeder,2025-08,commercial,9941492.0,7545301.0
+Chemical Feeder,2025-04,industrial,8486063.0,8291316.0
+Brick Kiln Feeder,2025-08,domestic,1663865.0,1300703.0
+City Park Feeder,2025-04,commercial,8620354.0,8024383.0
+Cement Feeder,2025-04,commercial,2010339.0,1879232.0
+City Park Feeder,2025-06,domestic,9139296.0,7795898.0
+Stonebridge Feeder,2025-11,agricultural,1914425.0,1448694.0
+Steel Yard Feeder,2025-06,industrial,9869089.0,9188235.0
+Clocktower Feeder,2025-08,commercial,2828460.0,2278046.0
+Dry Port Feeder,2025-12,industrial,12090039.0,10995474.0
+Pinewood Feeder,2025-12,commercial,1812143.0,1230302.0
+Maple Feeder,2025-09,domestic,2278274.0,1759836.0
+Brick Kiln Feeder,2025-09,agricultural,804654.0,664579.0
+Hillview Feeder,2025-09,commercial,2992258.0,2672696.0
+Museum Feeder,2025-01,domestic,4066541.0,3385662.0
+Harvest Feeder,2025-01,agricultural,2098265.0,1752274.0
+Station Feeder,2025-09,domestic,6587130.0,6208021.0
+Greenfield Feeder,2025-08,domestic,5601556.0,4326410.0
+Mango Grove Feeder,2025-09,domestic,3418203.0,2709632.0
+Riverside Feeder,2025-11,domestic,3149140.0,3004522.0
+Packaging Feeder,2025-03,domestic,960381.0,792011.0
+Assembly Feeder,2025-08,industrial,13541536.0,12461864.0
+Packaging Feeder,2025-06,domestic,1315247.0,1148003.0
+Museum Feeder,2025-11,domestic,4099077.0,3158415.0
+Clocktower Feeder,2025-10,commercial,2359034.0,1830777.0
+Stonebridge Feeder,2025-02,agricultural,1897292.0,1525556.0
+Library Feeder,2025-06,commercial,9737456.0,7745789.0
+Clocktower Feeder,2025-05,commercial,2979579.0,2277218.0
+Old Bazaar Feeder,2025-01,domestic,1234833.0,885782.0
+Chemical Feeder,2025-04,commercial,1995391.0,1827056.0
+Meadow Feeder,2025-08,domestic,10097000.0,7740133.0
+Foundry Feeder,2025-07,industrial,15729240.0,15497724.0
+Lakeside Feeder,2025-05,domestic,6025679.0,4907051.0
+Stadium Feeder,2025-06,domestic,8110021.0,7113279.0
+Foundry Feeder,2025-05,commercial,3409642.0,3175341.0
+Pinewood Feeder,2025-01,commercial,1647227.0,1196447.0
+Textile Feeder,2025-06,commercial,2293221.0,2002346.0
+Cement Feeder,2025-08,domestic,416814.0,383897.0
+Chemical Feeder,2025-04,domestic,896646.0,862605.0
+Maple Feeder,2025-12,domestic,1805304.0,1429095.0
+Windmill Feeder,2025-07,domestic,4652094.0,3762842.0
+Stadium Feeder,2025-02,domestic,5367517.0,4698817.0
+Library Feeder,2025-01,domestic,5606447.0,4287908.0
+Pasture Feeder,2025-06,agricultural,2141894.0,1996001.0
+Maple Feeder,2025-01,commercial,721148.0,594940.0
+Riverside Feeder,2025-03,commercial,1352625.0,1258688.0
+Well Side Feeder,2025-12,agricultural,2229573.0,1694191.0
+Windmill Feeder,2025-12,agricultural,1778235.0,1456995.0
+Valley Feeder,2025-04,commercial,1758110.0,1510284.0
+Maple Feeder,2025-04,domestic,2183892.0,1682612.0
+Warehouse Feeder,2025-02,industrial,7228063.0,6460709.0
+Pinewood Feeder,2025-06,domestic,6540697.0,4374618.0
+Chemical Feeder,2025-01,domestic,697953.0,672444.0
+Chemical Feeder,2025-08,domestic,1005954.0,992930.0
+Dry Port Feeder,2025-01,industrial,11701540.0,10529018.0
+Valley Feeder,2025-12,commercial,1422089.0,1204549.0
+Dry Port Feeder,2025-09,industrial,14252827.0,12891381.0
+Hillview Feeder,2025-01,commercial,2547296.0,2172755.0
+Dry Port Feeder,2025-12,domestic,1233966.0,1110551.0
+Warehouse Feeder,2025-07,commercial,2795817.0,2544314.0
+Foundry Feeder,2025-12,industrial,10978658.0,10809497.0
+Lakeside Feeder,2025-03,commercial,1944104.0,1672086.0
+City Park Feeder,2025-12,domestic,5966823.0,5527954.0
+Cold Store Feeder,2025-06,commercial,3182751.0,2795650.0
+Harvest Feeder,2025-06,agricultural,3413156.0,2918387.0
+Canal Feeder,2025-04,domestic,3069132.0,2595406.0
+Dry Port Feeder,2025-09,domestic,1442060.0,1287282.0
+Greenfield Feeder,2025-09,domestic,4720493.0,3864462.0
+Tubewell Feeder,2025-11,agricultural,2374747.0,1990249.0
+Windmill Feeder,2025-10,domestic,3519931.0,3102760.0
+Packaging Feeder,2025-08,domestic,1419880.0,1165317.0
+Canal Feeder,2025-12,domestic,2969931.0,2395272.0
+Hillview Feeder,2025-05,domestic,8298076.0,7089775.0
+Pasture Feeder,2025-07,domestic,3470552.0,3119417.0
+Canal Feeder,2025-01,agricultural,1735328.0,1430609.0
+Chemical Feeder,2025-10,domestic,831133.0,822527.0
+Cold Store Feeder,2025-12,commercial,2136100.0,1984119.0
+Garden Feeder,2025-01,commercial,5788035.0,5283186.0
+Clocktower Feeder,2025-05,domestic,2253030.0,1795415.0
+Dry Port Feeder,2025-04,industrial,13547451.0,12109838.0
+Sunrise Feeder,2025-09,commercial,2885128.0,2803363.0
+Packaging Feeder,2025-01,domestic,962170.0,813317.0
+Tubewell Feeder,2025-04,agricultural,2738685.0,2306198.0
+Meadow Feeder,2025-02,domestic,6617425.0,5008165.0
+Station Feeder,2025-10,commercial,6828758.0,6369131.0
+Riverside Feeder,2025-05,domestic,4227591.0,3900287.0
+Clocktower Feeder,2025-02,commercial,2052697.0,1620058.0
+Packaging Feeder,2025-06,industrial,12548559.0,11048704.0
+Foundry Feeder,2025-03,domestic,1048213.0,1034828.0
+Cold Store Feeder,2025-04,domestic,939091.0,869597.0
+Dry Port Feeder,2025-10,industrial,12362342.0,11040400.0
+Brick Kiln Feeder,2025-03,agricultural,637300.0,519293.0
+Cement Feeder,2025-04,domestic,853410.0,827454.0
+Orchard Feeder,2025-03,domestic,7862002.0,7489265.0
+Orchard Feeder,2025-06,domestic,9952928.0,9062935.0
+Brick Kiln Feeder,2025-03,domestic,1152273.0,978409.0
+Cold Store Feeder,2025-10,commercial,2168944.0,1964613.0
+Brick Kiln Feeder,2025-02,agricultural,622122.0,470195.0
+Cement Feeder,2025-02,commercial,1697887.0,1624681.0
+Hillview Feeder,2025-11,commercial,2336686.0,2045353.0
+Hillview Feeder,2025-07,commercial,3598827.0,3112250.0
+Packaging Feeder,2025-11,industrial,8820079.0,7889649.0
+Steel Yard Feeder,2025-02,industrial,6268794.0,5970068.0
+Barrage Feeder,2025-10,domestic,3307377.0,2640520.0
+Dry Port Feeder,2025-05,domestic,869346.0,797515.0
+Tubewell Feeder,2025-06,domestic,5826930.0,4813977.0
+Sunrise Feeder,2025-11,commercial,2218831.0,2117275.0
+Foundry Feeder,2025-09,commercial,3297319.0,3127312.0
+Barrage Feeder,2025-02,domestic,,
+Maple Feeder,2025-09,commercial,892748.0,668846.0
+Orchard Feeder,2025-02,commercial,2565294.0,2392064.0
+City Park Feeder,2025-02,commercial,7178798.0,6204098.0
+Fountain Feeder,2025-09,commercial,8799816.0,7446344.0
+Well Side Feeder,2025-11,agricultural,2220434.0,1689747.0
+Well Side Feeder,2025-03,agricultural,2146976.0,1671177.0
+Assembly Feeder,2025-06,domestic,1468317.0,1331488.0
+Library Feeder,2025-05,domestic,7170666.0,5776594.0
+Greenfield Feeder,2025-03,commercial,1646541.0,1357993.0
+Canal Feeder,2025-08,domestic,3986004.0,3191864.0
+Sunrise Feeder,2025-05,domestic,7999829.0,7302553.0
+Stonebridge Feeder,2025-12,domestic,3487330.0,2910390.0
+Chemical Feeder,2025-08,commercial,2281129.0,2249884.0
+Old Bazaar Feeder,2025-03,commercial,1645838.0,1207422.0
+Dry Port Feeder,2025-03,commercial,3006727.0,2674451.0
+Textile Feeder,2025-08,domestic,1035794.0,912259.0
+Cold Store Feeder,2025-05,commercial,2671897.0,2373802.0
+Well Side Feeder,2025-10,agricultural,2441073.0,1814937.0
+Old Bazaar Feeder,2025-07,commercial,2466405.0,1827675.0
+Mango Grove Feeder,2025-03,domestic,2695224.0,2041530.0
+Well Side Feeder,2025-03,domestic,3745307.0,2761891.0
+Meadow Feeder,2025-07,domestic,10031414.0,7081124.0
+Windmill Feeder,2025-04,domestic,3773544.0,3115638.0
+Riverside Feeder,2025-06,domestic,4608169.0,4049875.0
+Pasture Feeder,2025-04,agricultural,1595777.0,1497446.0
+Maple Feeder,2025-06,domestic,2601320.0,2069167.0
+Stonebridge Feeder,2025-07,domestic,5108631.0,3869923.0
+Cold Store Feeder,2025-04,industrial,9764403.0,8860318.0
+Mango Grove Feeder,2025-04,agricultural,1774279.0,1346420.0
+Orchard Feeder,2025-01,domestic,6723466.0,6449399.0
+Steel Yard Feeder,2025-09,industrial,8613944.0,8284237.0
+Stonebridge Feeder,2025-08,domestic,5199077.0,4195808.0
+Pinewood Feeder,2025-07,domestic,6628895.0,4513052.0
+Lakeside Feeder,2025-02,commercial,1802480.0,1455733.0
+Steel Yard Feeder,2025-10,industrial,7264987.0,6972964.0
+Barrage Feeder,2025-11,domestic,2992995.0,2306284.0
+Stadium Feeder,2025-05,domestic,7176968.0,6423708.0
+Orchard Feeder,2025-07,commercial,3748411.0,3602121.0
+Well Side Feeder,2025-01,domestic,3930117.0,2947676.0
+Windmill Feeder,2025-03,domestic,3212362.0,2740367.0
+Well Side Feeder,2025-02,agricultural,2056821.0,1448434.0
+Chemical Feeder,2025-09,commercial,2239955.0,2239955.0
+Warehouse Feeder,2025-11,domestic,882450.0,778348.0
+Greenfield Feeder,2025-11,commercial,1654801.0,1340526.0
+Pasture Feeder,2025-10,domestic,2893919.0,2561974.0
+Lakeside Feeder,2025-07,domestic,6070801.0,5012354.0
+Dry Port Feeder,2025-02,industrial,10664320.0,9080745.0
+Stadium Feeder,2025-09,domestic,7069467.0,6108966.0
+Tubewell Feeder,2025-02,domestic,3602541.0,2743027.0
+Hillview Feeder,2025-07,domestic,9299817.0,7990567.0
+Barrage Feeder,2025-08,agricultural,2731440.0,2077680.0
+Brick Kiln Feeder,2025-02,domestic,1080669.0,868651.0
+Foundry Feeder,2025-04,commercial,3014477.0,2834525.0
+Pinewood Feeder,2025-04,domestic,5110230.0,3513118.0
+Mango Grove Feeder,2025-11,domestic,2619933.0,1939453.0
+Windmill Feeder,2025-11,domestic,3037379.0,2483538.0
+Canal Feeder,2025-04,agricultural,1903555.0,1677010.0
+Maple Feeder,2025-03,commercial,853189.0,684283.0
+Library Feeder,2025-03,domestic,5680329.0,4773189.0
+Assembly Feeder,2025-12,industrial,9898718.0,9301606.0
+Chemical Feeder,2025-06,industrial,11257571.0,10988352.0
+Museum Feeder,2025-10,domestic,4254065.0,3341236.0
+Barrage Feeder,2025-05,agricultural,2296417.0,1909349.0
+Clocktower Feeder,2025-03,commercial,2224456.0,1791810.0
+Maple Feeder,2025-05,commercial,912710.0,661947.0
+Fountain Feeder,2025-12,domestic,5164315.0,4343194.0
+Lakeside Feeder,2025-07,commercial,2324990.0,1978131.0
+Brick Kiln Feeder,2025-06,agricultural,960057.0,798366.0
+Fountain Feeder,2025-02,domestic,4794047.0,4175633.0
+Orchard Feeder,2025-02,domestic,6394500.0,6249857.0
+Library Feeder,2025-09,domestic,6673052.0,5644322.0
+Assembly Feeder,2025-07,industrial,14174157.0,13530541.0
+City Park Feeder,2025-01,domestic,5727781.0,4849315.0
+Stadium Feeder,2025-09,commercial,9619622.0,8496375.0
+Stadium Feeder,2025-07,domestic,8090955.0,6831758.0
+Brick Kiln Feeder,2025-04,domestic,1289256.0,1029432.0
+Garden Feeder,2025-02,commercial,5078836.0,4576362.0
+Pinewood Feeder,2025-06,commercial,2523344.0,1763658.0
+Lakeside Feeder,2025-10,commercial,2373731.0,2034535.0
+City Park Feeder,2025-09,domestic,7242843.0,6425951.0
+Chemical Feeder,2025-11,industrial,6911546.0,6687557.0
+Assembly Feeder,2025-09,industrial,12169973.0,11482917.0
+Station Feeder,2025-12,domestic,4927250.0,4456482.0
+Brick Kiln Feeder,2025-10,domestic,1177095.0,891441.0
+City Park Feeder,2025-08,domestic,8661990.0,7884586.0
+Packaging Feeder,2025-05,domestic,1179204.0,1038645.0
+Fountain Feeder,2025-08,commercial,9726448.0,8185061.0
+Station Feeder,2025-04,commercial,7057560.0,6412968.0
+Cement Feeder,2025-01,commercial,1739434.0,1722926.0
+Harvest Feeder,2025-02,agricultural,2008179.0,1706141.0
+Old Bazaar Feeder,2025-01,commercial,1559946.0,1199113.0
+Greenfield Feeder,2025-08,commercial,2288515.0,1888957.0
+Hillview Feeder,2025-03,commercial,2547714.0,2283834.0
+Packaging Feeder,2025-07,industrial,12941384.0,11116238.0
+Riverside Feeder,2025-05,commercial,1560065.0,1448487.0
+Pinewood Feeder,2025-09,domestic,5252800.0,3615311.0
+Assembly Feeder,2025-10,commercial,2341117.0,2306298.0
+Stonebridge Feeder,2025-10,domestic,3818311.0,3090099.0
+Packaging Feeder,2025-01,industrial,8814629.0,7328719.0
+Riverside Feeder,2025-09,commercial,1538546.0,1454588.0
+Pinewood Feeder,2025-05,domestic,5655323.0,4009999.0
+Sunrise Feeder,2025-01,commercial,2333202.0,2206399.0
+Warehouse Feeder,2025-03,commercial,2220012.0,1951485.0
+Station Feeder,2025-01,domestic,5021810.0,4873310.0
+Clocktower Feeder,2025-11,domestic,1546264.0,1148653.0
+Garden Feeder,2025-06,domestic,6525966.0,6189058.0
+City Park Feeder,2025-10,commercial,8725605.0,8372367.0
+Museum Feeder,2025-03,domestic,4504303.0,3562990.0
+Cement Feeder,2025-06,domestic,1208749.0,1170041.0
+Warehouse Feeder,2025-05,industrial,10435714.0,9265623.0
+Cement Feeder,2025-10,industrial,7658027.0,7470881.0
+Hillview Feeder,2025-04,commercial,2872694.0,2549443.0
+Meadow Feeder,2025-12,domestic,7313322.0,5794189.0
+City Park Feeder,2025-07,commercial,11005120.0,9818504.0
+Riverside Feeder,2025-03,domestic,3303936.0,3019473.0
+Textile Feeder,2025-07,domestic,1058189.0,933617.0
+Garden Feeder,2025-11,commercial,5365694.0,4928516.0
+Well Side Feeder,2025-05,agricultural,2769412.0,2172686.0
+Pasture Feeder,2025-09,agricultural,1810937.0,1735848.0
+Lakeside Feeder,2025-11,commercial,2406497.0,1995503.0
+Well Side Feeder,2025-06,agricultural,3081137.0,2288063.0
+Cement Feeder,2025-07,commercial,2556505.0,2348501.0
+Cement Feeder,2025-12,domestic,848875.0,799097.0
+Foundry Feeder,2025-11,industrial,9647235.0,9647235.0
+Hillview Feeder,2025-04,domestic,6964594.0,6288508.0
+Mango Grove Feeder,2025-10,agricultural,1823349.0,1408239.0
+Tubewell Feeder,2025-07,agricultural,3709110.0,3057004.0
+Cold Store Feeder,2025-04,commercial,2229158.0,2075851.0
+Windmill Feeder,2025-11,agricultural,1743514.0,1399937.0
+Stonebridge Feeder,2025-01,domestic,3464397.0,2743396.0
+Steel Yard Feeder,2025-06,domestic,,
+Pinewood Feeder,2025-08,commercial,2290429.0,1649727.0
+Windmill Feeder,2025-04,agricultural,2149999.0,1896439.0
+Pasture Feeder,2025-03,domestic,2561662.0,2371878.0
+Assembly Feeder,2025-06,industrial,14169885.0,13893652.0
+Canal Feeder,2025-06,domestic,4344786.0,3730096.0
+Pinewood Feeder,2025-02,domestic,4189125.0,2688627.0
+Valley Feeder,2025-05,domestic,4536414.0,4014563.0
+Cement Feeder,2025-02,domestic,726942.0,710314.0
+Cold Store Feeder,2025-11,domestic,834349.0,749447.0
+Clocktower Feeder,2025-04,domestic,1984468.0,1631596.0
+Well Side Feeder,2025-12,domestic,3759851.0,2723370.0
+Cement Feeder,2025-09,domestic,948130.0,933465.0
+Assembly Feeder,2025-01,industrial,9302474.0,8512257.0
+Harvest Feeder,2025-09,domestic,5161041.0,4734566.0
+Court Road Feeder,2025-04,commercial,4991687.0,4420385.0
+Garden Feeder,2025-09,commercial,6257902.0,5739549.0
+Museum Feeder,2025-05,commercial,7405065.0,5923418.0
+Museum Feeder,2025-03,commercial,5785641.0,4700988.0
+Windmill Feeder,2025-02,domestic,2917348.0,2511633.0
+Fountain Feeder,2025-10,commercial,,
+Lakeside Feeder,2025-09,domestic,6035206.0,4898292.0
+Textile Feeder,2025-07,industrial,10005167.0,8882948.0
+Riverside Feeder,2025-07,domestic,4908793.0,4399417.0
+Steel Yard Feeder,2025-11,industrial,6251890.0,6159298.0
+Assembly Feeder,2025-11,domestic,889436.0,845088.0
+Steel Yard Feeder,2025-05,commercial,2107010.0,1974815.0
+Pinewood Feeder,2025-10,commercial,1832192.0,1216198.0
+Cold Store Feeder,2025-01,industrial,8516434.0,8023476.0
+Harvest Feeder,2025-08,domestic,5517592.0,4816682.0
+Greenfield Feeder,2025-05,domestic,4752545.0,3892269.0
+Garden Feeder,2025-05,commercial,6985782.0,6723908.0
+Well Side Feeder,2025-04,agricultural,2694580.0,1989170.0
+Stonebridge Feeder,2025-04,agricultural,2551209.0,2044530.0
+Well Side Feeder,2025-08,domestic,5416950.0,4089580.0
+Packaging Feeder,2025-08,industrial,12561607.0,10877539.0
+Brick Kiln Feeder,2025-12,agricultural,638221.0,517627.0
+Library Feeder,2025-10,domestic,5753198.0,4944228.0
+Canal Feeder,2025-08,agricultural,2221011.0,1819371.0
+Cement Feeder,2025-07,domestic,1093865.0,1077691.0
+Foundry Feeder,2025-08,domestic,1458006.0,1415797.0
+Lakeside Feeder,2025-11,domestic,6018933.0,4858353.0
+Station Feeder,2025-02,commercial,5759426.0,5476640.0
+Harvest Feeder,2025-11,domestic,3818348.0,3236680.0
+Riverside Feeder,2025-07,commercial,1897361.0,1766688.0
+Foundry Feeder,2025-03,commercial,2541881.0,2401601.0
+Stadium Feeder,2025-02,commercial,6829612.0,5951400.0
+Textile Feeder,2025-11,industrial,6743587.0,5805914.0
+Garden Feeder,2025-04,domestic,5057883.0,4702809.0
+Orchard Feeder,2025-05,commercial,3574444.0,3363363.0
+Fountain Feeder,2025-11,domestic,5166260.0,4352748.0
+Steel Yard Feeder,2025-10,commercial,1767717.0,1617587.0
+Textile Feeder,2025-09,industrial,8504310.0,8104428.0
+Hillview Feeder,2025-12,domestic,6461191.0,5789287.0
+Warehouse Feeder,2025-10,industrial,8941166.0,8201029.0
+Valley Feeder,2025-01,domestic,3335792.0,3005751.0
+Court Road Feeder,2025-07,commercial,6151183.0,5496876.0
+Dry Port Feeder,2025-02,domestic,1174073.0,1032225.0
+Steel Yard Feeder,2025-07,domestic,1021993.0,996238.0
+Fountain Feeder,2025-06,commercial,9590051.0,8219422.0
+Library Feeder,2025-12,commercial,7070671.0,5676194.0
+Valley Feeder,2025-01,commercial,1277588.0,1090222.0
+Fountain Feeder,2025-09,domestic,6697204.0,5503333.0
+Valley Feeder,2025-08,commercial,1947761.0,1771224.0
+Mango Grove Feeder,2025-12,domestic,2649070.0,2049397.0
+Steel Yard Feeder,2025-12,industrial,6585353.0,6137032.0
+Assembly Feeder,2025-06,commercial,3592524.0,3433853.0
+Greenfield Feeder,2025-05,commercial,1959527.0,1675660.0
+Foundry Feeder,2025-06,industrial,15172749.0,14167790.0
+Assembly Feeder,2025-11,commercial,2172395.0,2097444.0
+Court Road Feeder,2025-10,domestic,3732316.0,3276464.0
+Pasture Feeder,2025-05,domestic,3117054.0,2924327.0
+Brick Kiln Feeder,2025-12,domestic,1009658.0,824997.0
+Packaging Feeder,2025-09,industrial,11191484.0,9727159.0
+Pinewood Feeder,2025-02,commercial,1599261.0,1163377.0
+Cement Feeder,2025-01,domestic,775084.0,751404.0
+Valley Feeder,2025-06,domestic,4904914.0,4406172.0
+Garden Feeder,2025-06,commercial,7744327.0,7254276.0
+Library Feeder,2025-01,commercial,6838540.0,5695018.0
+Harvest Feeder,2025-11,agricultural,2235593.0,2004974.0
+Warehouse Feeder,2025-06,domestic,1191040.0,1026912.0
+Textile Feeder,2025-06,industrial,9673360.0,8034366.0
+Museum Feeder,2025-12,commercial,5747219.0,4622654.0
+Foundry Feeder,2025-04,industrial,12718631.0,12718631.0
+Packaging Feeder,2025-03,commercial,2119479.0,1796419.0
+Foundry Feeder,2025-02,commercial,2553671.0,2400686.0
+Cement Feeder,2025-07,industrial,10992125.0,10647415.0
+Assembly Feeder,2025-09,commercial,2780939.0,2598929.0
+Riverside Feeder,2025-12,commercial,1312488.0,1187500.0
+Textile Feeder,2025-02,domestic,677377.0,576647.0
+Dry Port Feeder,2025-11,industrial,11898774.0,10530868.0
+Textile Feeder,2025-06,domestic,975577.0,934698.0
+Steel Yard Feeder,2025-03,industrial,6428830.0,6141903.0
+Maple Feeder,2025-08,commercial,1093825.0,871774.0
+Textile Feeder,2025-03,domestic,722058.0,662142.0
+Assembly Feeder,2025-12,commercial,2376037.0,2169297.0
+Lakeside Feeder,2025-03,domestic,4899799.0,4035901.0
+Station Feeder,2025-03,domestic,5188708.0,5065222.0
+Garden Feeder,2025-03,commercial,5710515.0,5304023.0
+Packaging Feeder,2025-09,domestic,1155531.0,1017598.0
+Old Bazaar Feeder,2025-04,commercial,,
+Valley Feeder,2025-07,domestic,5436379.0,4923024.0
+Steel Yard Feeder,2025-07,industrial,9780348.0,9698744.0
+Windmill Feeder,2025-06,agricultural,2631661.0,2215510.0
+Riverside Feeder,2025-02,commercial,1292130.0,1232011.0
+Old Bazaar Feeder,2025-11,domestic,1257576.0,968310.0
+Cement Feeder,2025-05,domestic,1045178.0,976346.0
+City Park Feeder,2025-09,commercial,9300250.0,8263184.0
+Cold Store Feeder,2025-09,industrial,10785509.0,9961383.0
+Sunrise Feeder,2025-03,commercial,2293282.0,2190461.0
+Tubewell Feeder,2025-10,domestic,4239124.0,3513091.0
+Foundry Feeder,2025-06,commercial,3860273.0,3676835.0
+Sunrise Feeder,2025-06,commercial,3409441.0,3315040.0
+Clocktower Feeder,2025-02,domestic,1559701.0,1188658.0
+Library Feeder,2025-08,domestic,7952688.0,6148981.0
+Chemical Feeder,2025-03,domestic,724636.0,699094.0
+Pinewood Feeder,2025-05,commercial,2172799.0,1468724.0
+Stadium Feeder,2025-11,domestic,5625794.0,5077519.0
+Packaging Feeder,2025-02,industrial,8115254.0,6992331.0
+Greenfield Feeder,2025-04,domestic,4148216.0,3351903.0
+Textile Feeder,2025-12,industrial,6724292.0,6073747.0
+Museum Feeder,2025-04,domestic,5170177.0,4024726.0
+Old Bazaar Feeder,2025-08,domestic,1818365.0,1304595.0
+Cement Feeder,2025-09,industrial,9227640.0,8481829.0
+Clocktower Feeder,2025-09,domestic,2120452.0,1738722.0
+Museum Feeder,2025-04,commercial,6328894.0,4989857.0
+Foundry Feeder,2025-04,domestic,1245541.0,1245541.0
+Dry Port Feeder,2025-10,commercial,3275684.0,2978747.0
+Stadium Feeder,2025-12,commercial,7118014.0,6204220.0
+Cold Store Feeder,2025-01,domestic,971706.0,920945.0
+Textile Feeder,2025-08,commercial,2244638.0,2005897.0
+Old Bazaar Feeder,2025-02,domestic,1232230.0,914738.0
+Barrage Feeder,2025-03,agricultural,1717850.0,1446035.0
+Chemical Feeder,2025-01,commercial,1660924.0,1618281.0
+Old Bazaar Feeder,2025-02,commercial,1687381.0,1303959.0
+Windmill Feeder,2025-08,domestic,4363800.0,3665154.0
+Foundry Feeder,2025-08,commercial,3360326.0,3284639.0
+Stonebridge Feeder,2025-06,agricultural,3184641.0,2612309.0
+Assembly Feeder,2025-10,domestic,951726.0,889225.0
+Steel Yard Feeder,2025-06,commercial,2344135.0,2299307.0
+Windmill Feeder,2025-02,agricultural,1826674.0,1522029.0
+Packaging Feeder,2025-10,industrial,9543821.0,8181159.0
+Stadium Feeder,2025-11,commercial,7033316.0,6071242.0
+Textile Feeder,2025-01,domestic,683044.0,636447.0
+Valley Feeder,2025-12,domestic,3746395.0,3331877.0
+Old Bazaar Feeder,2025-03,domestic,1310227.0,930590.0
+Canal Feeder,2025-03,domestic,2830188.0,2374216.0
+Steel Yard Feeder,2025-12,domestic,687784.0,651146.0
+Cold Store Feeder,2025-11,industrial,8023643.0,7415938.0
+Well Side Feeder,2025-06,domestic,5414937.0,4152867.0
+Cold Store Feeder,2025-12,domestic,895227.0,849634.0
+Chemical Feeder,2025-11,commercial,1669080.0,1669080.0
+Chemical Feeder,2025-09,domestic,971580.0,937029.0
+Chemical Feeder,2025-12,industrial,7079969.0,6905879.0
+Maple Feeder,2025-11,commercial,732165.0,535877.0
+Old Bazaar Feeder,2025-11,commercial,1592537.0,1188671.0
+Steel Yard Feeder,2025-03,commercial,1569452.0,1491345.0
+Fountain Feeder,2025-05,domestic,6623433.0,5462941.0
+Maple Feeder,2025-03,domestic,2067724.0,1590691.0
+Harvest Feeder,2025-09,agricultural,2981736.0,2633362.0
+Mango Grove Feeder,2025-10,domestic,3201017.0,2265155.0
+Barrage Feeder,2025-12,domestic,3063247.0,2563202.0
+Canal Feeder,2025-06,agricultural,2668153.0,2244480.0
+Hillview Feeder,2025-10,commercial,2713966.0,2420506.0
+Pasture Feeder,2025-06,domestic,3814543.0,3556480.0
+Greenfield Feeder,2025-10,commercial,1658282.0,1355171.0
+Cold Store Feeder,2025-06,domestic,1466694.0,1397867.0
+Textile Feeder,2025-12,commercial,1768384.0,1494758.0
+Garden Feeder,2025-08,commercial,7935277.0,7441715.0
+Packaging Feeder,2025-08,commercial,3160457.0,2781541.0
+Steel Yard Feeder,2025-04,domestic,763237.0,701751.0
+Garden Feeder,2025-12,commercial,5602803.0,4963273.0
+Court Road Feeder,2025-12,domestic,3225794.0,2898874.0
+Fountain Feeder,2025-02,commercial,5996155.0,4973301.0
+Warehouse Feeder,2025-08,domestic,1102419.0,975325.0
+Clocktower Feeder,2025-07,commercial,3127045.0,2400460.0
+Garden Feeder,2025-10,commercial,6591446.0,5539003.0
+Library Feeder,2025-07,domestic,7829503.0,6457213.0
+Warehouse Feeder,2025-02,domestic,772828.0,677046.0
+Riverside Feeder,2025-09,domestic,3886639.0,3449264.0
+Chemical Feeder,2025-02,commercial,1590160.0,1568384.0
+Assembly Feeder,2025-10,industrial,9851446.0,9178194.0
+Meadow Feeder,2025-07,commercial,3936193.0,2972166.0
+Barrage Feeder,2025-07,agricultural,2806374.0,2281389.0
+Sunrise Feeder,2025-10,commercial,2549238.0,2337400.0
+Windmill Feeder,2025-01,domestic,3057623.0,2576699.0
+Riverside Feeder,2025-11,commercial,1209905.0,1164584.0
+Valley Feeder,2025-09,commercial,1838171.0,1732705.0
+Library Feeder,2025-04,commercial,7724459.0,6389669.0
+Brick Kiln Feeder,2025-01,domestic,1143819.0,963297.0
+Riverside Feeder,2025-01,commercial,1220217.0,1113386.0
+Pinewood Feeder,2025-08,domestic,6140427.0,3998514.0
+Mango Grove Feeder,2025-04,domestic,3101804.0,2346342.0
+Dry Port Feeder,2025-06,domestic,1731132.0,1493002.0
+Cement Feeder,2025-11,domestic,761514.0,726570.0
+Stonebridge Feeder,2025-07,agricultural,3090921.0,2538087.0
+Station Feeder,2025-09,commercial,8091849.0,8091849.0
+Brick Kiln Feeder,2025-10,agricultural,698809.0,542840.0
+Steel Yard Feeder,2025-05,industrial,8867082.0,8595889.0
+Lakeside Feeder,2025-08,commercial,2389054.0,2021094.0
+Hillview Feeder,2025-08,commercial,3790109.0,3221418.0
+Cement Feeder,2025-04,industrial,8559417.0,7914240.0
+Warehouse Feeder,2025-04,industrial,9174371.0,8359644.0
+Foundry Feeder,2025-10,commercial,2672283.0,2483146.0
+Court Road Feeder,2025-02,commercial,3957387.0,3500636.0
+Stadium Feeder,2025-05,commercial,9320394.0,8216919.0
+Cold Store Feeder,2025-09,commercial,2574506.0,2379102.0
+Stadium Feeder,2025-04,commercial,8172054.0,7013846.0
+Harvest Feeder,2025-01,domestic,3803206.0,3298297.0
+Sunrise Feeder,2025-06,domestic,8236673.0,7918044.0
+City Park Feeder,2025-01,commercial,7489085.0,6510609.0
+Court Road Feeder,2025-01,domestic,3264052.0,2959591.0
+Mango Grove Feeder,2025-05,domestic,3559196.0,2648333.0
+Museum Feeder,2025-05,domestic,5650588.0,4553500.0
+Valley Feeder,2025-10,commercial,1429198.0,1272217.0
+Court Road Feeder,2025-10,commercial,4417202.0,3986789.0
+Court Road Feeder,2025-11,commercial,4074423.0,3616135.0
+Sunrise Feeder,2025-05,commercial,3241711.0,3138005.0
+Foundry Feeder,2025-11,domestic,1028091.0,975410.0
+Cold Store Feeder,2025-02,commercial,2035117.0,1928101.0
+Tubewell Feeder,2025-06,agricultural,3533971.0,2924594.0
+Packaging Feeder,2025-02,domestic,903761.0,765204.0
+Mango Grove Feeder,2025-07,agricultural,2465858.0,1886863.0
+Orchard Feeder,2025-10,domestic,7472809.0,6707708.0
+Chemical Feeder,2025-07,domestic,1057807.0,1028127.0
+Pinewood Feeder,2025-09,commercial,2057381.0,1371547.0
+Assembly Feeder,2025-02,industrial,9061056.0,8856930.0
+Tubewell Feeder,2025-03,domestic,4224807.0,3458432.0
+Greenfield Feeder,2025-10,domestic,4035631.0,3088488.0
+Meadow Feeder,2025-04,domestic,8218113.0,6426929.0
+Assembly Feeder,2025-03,commercial,2450712.0,2248520.0
+Maple Feeder,2025-08,domestic,2755813.0,2131146.0
+Museum Feeder,2025-01,commercial,,
+Valley Feeder,2025-11,domestic,3567244.0,3277627.0
+Foundry Feeder,2025-09,domestic,1385533.0,1316025.0
+Cement Feeder,2025-12,commercial,1851027.0,1739609.0
+Court Road Feeder,2025-05,commercial,6056739.0,5587839.0
+Harvest Feeder,2025-08,agricultural,3417891.0,2899823.0
+Lakeside Feeder,2025-01,domestic,4922890.0,4293692.0
+Barrage Feeder,2025-07,domestic,4484597.0,3649468.0
+Lakeside Feeder,2025-05,commercial,2395896.0,2051130.0
+Warehouse Feeder,2025-01,commercial,1932696.0,1714673.0
+Well Side Feeder,2025-10,domestic,4319004.0,3299311.0
+Foundry Feeder,2025-12,commercial,2819949.0,2753763.0
+Warehouse Feeder,2025-03,industrial,8498416.0,7639787.0
+Museum Feeder,2025-09,commercial,7014400.0,5670641.0
+Orchard Feeder,2025-01,commercial,2633895.0,2473422.0
+Lakeside Feeder,2025-10,domestic,6039784.0,5138963.0
+Mango Grove Feeder,2025-08,agricultural,,
+Foundry Feeder,2025-07,domestic,1648803.0,1569257.0
+Warehouse Feeder,2025-09,domestic,1010029.0,913004.0
+Station Feeder,2025-11,commercial,5939109.0,5828453.0
+Sunrise Feeder,2025-08,domestic,8583454.0,8116617.0
+Steel Yard Feeder,2025-04,commercial,1769228.0,1717040.0
+Steel Yard Feeder,2025-09,commercial,2092744.0,1993670.0
+Stadium Feeder,2025-08,commercial,10041499.0,9068692.0
+Mango Grove Feeder,2025-06,agricultural,2128032.0,1553698.0
+Textile Feeder,2025-01,industrial,6366618.0,5722599.0
+Museum Feeder,2025-08,commercial,7529958.0,5793778.0
+Riverside Feeder,2025-02,domestic,3102866.0,2805260.0
+Dry Port Feeder,2025-06,commercial,3913335.0,3522802.0
+Museum Feeder,2025-09,domestic,5540883.0,4364933.0
+Assembly Feeder,2025-03,domestic,984340.0,895744.0
+Dry Port Feeder,2025-04,domestic,1407200.0,1241305.0
+Packaging Feeder,2025-04,industrial,9581945.0,8228007.0
+Steel Yard Feeder,2025-02,domestic,650223.0,642042.0
+Clocktower Feeder,2025-09,commercial,2711366.0,2160324.0
+Garden Feeder,2025-07,commercial,8059083.0,7255656.0
+Chemical Feeder,2025-03,commercial,1720079.0,1662241.0
+Harvest Feeder,2025-10,agricultural,2359994.0,2068823.0
+Textile Feeder,2025-03,commercial,1552839.0,1342333.0
+Library Feeder,2025-09,commercial,8877092.0,7807839.0
+Station Feeder,2025-12,commercial,6432088.0,5922363.0
+Meadow Feeder,2025-09,commercial,3367636.0,2524547.0
+Old Bazaar Feeder,2025-07,domestic,1941461.0,1376255.0
+Pasture Feeder,2025-05,agricultural,1874088.0,1696084.0
+Windmill Feeder,2025-01,agricultural,,
+City Park Feeder,2025-06,commercial,11289243.0,9951568.0
+Brick Kiln Feeder,2025-01,agricultural,651215.0,517625.0
+Dry Port Feeder,2025-04,commercial,3282724.0,2915613.0
+Windmill Feeder,2025-09,agricultural,2267389.0,1857560.0
+Orchard Feeder,2025-07,domestic,10408960.0,10264313.0
+Pasture Feeder,2025-02,agricultural,1377005.0,1219219.0
+Harvest Feeder,2025-03,agricultural,2371287.0,2011428.0
+Court Road Feeder,2025-07,domestic,4859910.0,4220753.0
+Orchard Feeder,2025-04,domestic,7725151.0,7228602.0
+Packaging Feeder,2025-03,industrial,8959999.0,7512562.0
+Warehouse Feeder,2025-09,industrial,10641581.0,9783683.0
+Pasture Feeder,2025-02,domestic,2330212.0,2203953.0
+Riverside Feeder,2025-06,commercial,1968542.0,1788893.0
+Mango Grove Feeder,2025-05,agricultural,2260572.0,1740956.0
+Lakeside Feeder,2025-01,commercial,1953084.0,1606132.0
+City Park Feeder,2025-11,commercial,7519009.0,6628619.0
+Chemical Feeder,2025-10,commercial,2030263.0,2027679.0
+Warehouse Feeder,2025-08,commercial,2709750.0,2432675.0
+Mango Grove Feeder,2025-06,domestic,3961261.0,2890916.0
+Packaging Feeder,2025-07,commercial,3000100.0,2581339.0
+Museum Feeder,2025-08,domestic,6083991.0,4939213.0
+Canal Feeder,2025-07,agricultural,2472502.0,2088061.0
+Cold Store Feeder,2025-05,industrial,10385978.0,9684643.0
+Station Feeder,2025-07,commercial,9525334.0,8535227.0
+Garden Feeder,2025-09,domestic,5301690.0,4914232.0
+Mango Grove Feeder,2025-07,domestic,,
+Sunrise Feeder,2025-07,domestic,8659470.0,8142995.0
+Tubewell Feeder,2025-01,domestic,4081245.0,3283860.0
+City Park Feeder,2025-02,domestic,5625311.0,4898817.0
+Chemical Feeder,2025-07,industrial,10089175.0,10013312.0
+Lakeside Feeder,2025-12,commercial,2276571.0,1903186.0
+Fountain Feeder,2025-03,domestic,5374809.0,4516664.0
+City Park Feeder,2025-03,domestic,6214761.0,5415721.0
+Windmill Feeder,2025-07,agricultural,2657278.0,2214368.0
+Foundry Feeder,2025-11,commercial,2543038.0,2522401.0
+Assembly Feeder,2025-04,commercial,2776476.0,2650352.0
+Textile Feeder,2025-07,commercial,2387059.0,2152797.0
+Stonebridge Feeder,2025-11,domestic,3247800.0,2576449.0
+Stadium Feeder,2025-07,commercial,10890321.0,9519797.0
+Barrage Feeder,2025-02,agricultural,1763996.0,1380970.0
+Meadow Feeder,2025-01,domestic,7237527.0,5901796.0
+Fountain Feeder,2025-06,domestic,7628695.0,6707977.0
+Clocktower Feeder,2025-03,domestic,1703048.0,1273111.0
+Cement Feeder,2025-08,commercial,987174.0,967719.0
+Old Bazaar Feeder,2025-09,commercial,2113925.0,1546474.0
+Assembly Feeder,2025-01,domestic,1009150.0,964631.0
+Mango Grove Feeder,2025-09,agricultural,2010819.0,1582732.0
+Dry Port Feeder,2025-07,industrial,17982980.0,15779215.0
+Assembly Feeder,2025-02,domestic,956953.0,932835.0
+Foundry Feeder,2025-01,domestic,1086694.0,1086694.0
+Barrage Feeder,2025-10,agricultural,1976103.0,1521147.0
+Cement Feeder,2025-10,commercial,1919874.0,1850295.0
+Greenfield Feeder,2025-01,domestic,3666748.0,2899966.0
+Canal Feeder,2025-10,domestic,3097223.0,2614831.0
+Warehouse Feeder,2025-06,commercial,3019227.0,2553869.0
+City Park Feeder,2025-05,domestic,7403314.0,6600259.0
+Well Side Feeder,2025-09,agricultural,2762910.0,2081675.0
+Brick Kiln Feeder,2025-05,agricultural,864974.0,674047.0
+Greenfield Feeder,2025-02,commercial,1579613.0,1265110.0
+Museum Feeder,2025-06,domestic,6336368.0,4999024.0
+Brick Kiln Feeder,2025-09,domestic,1469383.0,1214291.0
+Fountain Feeder,2025-01,commercial,6190851.0,5449264.0
+Station Feeder,2025-03,commercial,6285702.0,5875644.0
+Clocktower Feeder,2025-12,domestic,1734223.0,1223260.0
+Station Feeder,2025-07,domestic,7656599.0,7468890.0
+Windmill Feeder,2025-08,agricultural,2693501.0,2338485.0
+Maple Feeder,2025-07,commercial,1213485.0,888079.0
+Mango Grove Feeder,2025-08,domestic,4141634.0,3219149.0
+Assembly Feeder,2025-05,commercial,2981926.0,2720278.0
+Valley Feeder,2025-08,domestic,4967857.0,4394202.0
+Valley Feeder,2025-05,commercial,1879407.0,1638723.0
+Cold Store Feeder,2025-08,industrial,12164774.0,11146198.0
+Chemical Feeder,2025-08,industrial,9805856.0,9746910.0
+Court Road Feeder,2025-04,domestic,3887804.0,3386206.0
+Hillview Feeder,2025-11,domestic,5908387.0,5113568.0
+Station Feeder,2025-04,domestic,5221799.0,4907193.0
+Brick Kiln Feeder,2025-04,agricultural,735870.0,584848.0
+Maple Feeder,2025-12,commercial,690797.0,528345.0
+Textile Feeder,2025-11,domestic,738401.0,658101.0
+Packaging Feeder,2025-11,commercial,2285352.0,1864007.0
+Dry Port Feeder,2025-10,domestic,1373214.0,1245859.0
+Barrage Feeder,2025-01,domestic,3026484.0,2324855.0
+Mango Grove Feeder,2025-03,agricultural,1686558.0,1222891.0
+Lakeside Feeder,2025-02,domestic,4568642.0,3637721.0
+Chemical Feeder,2025-11,domestic,699138.0,684526.0
+Chemical Feeder,2025-09,industrial,9383982.0,9383982.0
+Greenfield Feeder,2025-12,commercial,1541640.0,1219484.0
+Foundry Feeder,2025-07,commercial,3633562.0,3513860.0
+Barrage Feeder,2025-01,agricultural,1769527.0,1426882.0
+Foundry Feeder,2025-05,industrial,14069193.0,13254489.0
+Stadium Feeder,2025-04,domestic,6681273.0,5980926.0
+Windmill Feeder,2025-05,agricultural,2328683.0,2023826.0
+Barrage Feeder,2025-11,agricultural,1704138.0,1262436.0
+Stadium Feeder,2025-01,commercial,7208841.0,6243567.0
+Textile Feeder,2025-05,commercial,2171258.0,1879022.0
+Well Side Feeder,2025-02,domestic,3441242.0,2536649.0
+Cold Store Feeder,2025-07,industrial,12265370.0,10937157.0
+Tubewell Feeder,2025-12,agricultural,2374650.0,2026122.0
+Orchard Feeder,2025-10,commercial,2938531.0,2703956.0
+Valley Feeder,2025-06,commercial,1889408.0,1699579.0
+Sunrise Feeder,2025-01,domestic,5804304.0,5558345.0
+Dry Port Feeder,2025-03,industrial,12299715.0,10658937.0
+Pinewood Feeder,2025-12,domestic,4431573.0,3212566.0
+Cold Store Feeder,2025-03,domestic,927961.0,862458.0
+Meadow Feeder,2025-12,commercial,2888758.0,2141247.0
+Packaging Feeder,2025-01,commercial,2230613.0,1952542.0
+Court Road Feeder,2025-03,commercial,4535019.0,4011153.0
+Meadow Feeder,2025-11,commercial,2494802.0,1929231.0
+Cold Store Feeder,2025-05,domestic,1127229.0,1036680.0
+City Park Feeder,2025-07,domestic,8663074.0,7832096.0
+Warehouse Feeder,2025-11,commercial,1966482.0,1763661.0
+Court Road Feeder,2025-06,commercial,6298554.0,5455703.0
+Clocktower Feeder,2025-11,commercial,2074728.0,1544659.0
+Old Bazaar Feeder,2025-05,domestic,1678094.0,1211843.0
+Library Feeder,2025-11,domestic,5094216.0,4082727.0
+Cement Feeder,2025-03,commercial,1738329.0,1626456.0
+Old Bazaar Feeder,2025-06,commercial,2341724.0,1797148.0
+Lakeside Feeder,2025-06,commercial,2239869.0,1853097.0
+Packaging Feeder,2025-04,domestic,946946.0,764901.0
+Packaging Feeder,2025-09,commercial,2663575.0,2311679.0
+Maple Feeder,2025-04,commercial,845506.0,631375.0
+Steel Yard Feeder,2025-11,commercial,1610078.0,1517446.0
+Textile Feeder,2025-03,industrial,6562325.0,5947527.0
+Fountain Feeder,2025-11,commercial,6544201.0,5522830.0
+Library Feeder,2025-04,domestic,6320659.0,5227551.0
+Assembly Feeder,2025-05,industrial,12069737.0,11659269.0
+Steel Yard Feeder,2025-08,commercial,2307612.0,2307612.0
+Lakeside Feeder,2025-09,commercial,2380924.0,1972945.0
+Clocktower Feeder,2025-01,domestic,1664182.0,1272764.0
+Valley Feeder,2025-11,commercial,1404293.0,1293537.0
+Foundry Feeder,2025-10,domestic,1054137.0,993044.0
+Mango Grove Feeder,2025-11,agricultural,1568639.0,1211086.0
+Lakeside Feeder,2025-04,commercial,2428738.0,2097239.0
+Steel Yard Feeder,2025-08,industrial,9088478.0,8516308.0
+Barrage Feeder,2025-05,domestic,4305597.0,3706097.0
+Canal Feeder,2025-11,domestic,2704297.0,2157254.0
+Assembly Feeder,2025-05,domestic,1232682.0,1179966.0
+Chemical Feeder,2025-12,domestic,715125.0,675356.0
+Windmill Feeder,2025-03,agricultural,1823095.0,1597850.0
+Court Road Feeder,2025-03,domestic,3569043.0,3140702.0
+Pinewood Feeder,2025-03,domestic,4346566.0,2982243.0
+Brick Kiln Feeder,2025-11,domestic,1059353.0,816748.0
+Cold Store Feeder,2025-08,commercial,3036967.0,2733072.0
+Library Feeder,2025-02,commercial,6905590.0,6019481.0
+Stonebridge Feeder,2025-01,agricultural,2056970.0,1600625.0
+Fountain Feeder,2025-12,commercial,6891592.0,5688850.0
+Station Feeder,2025-10,domestic,5175855.0,4956803.0
+Chemical Feeder,2025-05,industrial,9136072.0,8874738.0
+Hillview Feeder,2025-02,domestic,5914877.0,5215949.0
+Fountain Feeder,2025-07,commercial,9612258.0,8114813.0
+Sunrise Feeder,2025-12,domestic,6245214.0,6080994.0
+Canal Feeder,2025-07,domestic,4284667.0,3471217.0
+Assembly Feeder,2025-07,commercial,3392535.0,3239430.0
+Riverside Feeder,2025-12,domestic,3249356.0,2977766.0
+Steel Yard Feeder,2025-01,commercial,1523825.0,1451483.0
+Canal Feeder,2025-05,domestic,3857242.0,3105346.0
+Warehouse Feeder,2025-08,industrial,11047628.0,10133243.0
+Maple Feeder,2025-02,domestic,1767768.0,1325307.0
+Tubewell Feeder,2025-12,domestic,3994588.0,3446945.0
+Lakeside Feeder,2025-08,domestic,6030033.0,4834654.0
+Hillview Feeder,2025-06,domestic,9366557.0,8841059.0
+Meadow Feeder,2025-01,commercial,2899275.0,2221029.0
+Steel Yard Feeder,2025-01,industrial,6517778.0,6186908.0
+Harvest Feeder,2025-07,agricultural,3192834.0,2875679.0
+Dry Port Feeder,2025-06,industrial,16281856.0,14504265.0
+Cement Feeder,2025-02,industrial,6981611.0,6546162.0
+Brick Kiln Feeder,2025-07,agricultural,979886.0,758816.0
+Garden Feeder,2025-12,domestic,4595795.0,4326631.0
+Cold Store Feeder,2025-07,domestic,1372143.0,1239753.0

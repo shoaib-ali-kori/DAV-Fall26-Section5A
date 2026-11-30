@@ -1,0 +1,27 @@
+source,rule,affected
+feeder_register,Exact duplicates removed,0
+register,MVA converted to kVA,6
+energy_records,Exact duplicates removed,12
+energy,Canonical name / alias,44
+energy,MWh to kWh,35
+energy,MW to kW,18
+energy,Manual readings; repeated values require verification,1
+energy,Plant maintenance; retain low supply,1
+energy,Unverified grid reading; retain,1
+energy,Repeated monthly readings retained for review,9
+energy,Partial month excluded from paired energy totals,1
+energy,Invalid or missing paired energy excluded,13
+energy,Missing/invalid peak excluded,4
+billing_records,Exact duplicates removed,25
+billing,Canonical name / alias,106
+billing,Tariff standardized,1073
+billing,Missing or inconsistent payment pair excluded,18
+outage_logs,Exact duplicates removed,60
+outage,Canonical name / alias,143
+outage,Cause standardized,1194
+outage,start_time slash format parsed,182
+outage,restoration_time slash format parsed,182
+outage,Unknown/negative duration excluded,45
+energy,Memo: Rural Sep-Dec eligible rows,40
+energy,Memo: supplied kWh divided by 1.14,40
+energy,Memo: corrected supply below billed; pair excluded,0
